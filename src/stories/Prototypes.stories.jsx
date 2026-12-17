@@ -1,3 +1,4 @@
+import React from 'react';
 import { SwitchAndSave } from '../prototypes/SwitchAndSave.jsx';
 import { DeniedAtTheCounter as DeniedPrototype } from '../prototypes/DeniedAtTheCounter.jsx';
 import { KnowThePrice as PricePrototype } from '../prototypes/KnowThePrice.jsx';
