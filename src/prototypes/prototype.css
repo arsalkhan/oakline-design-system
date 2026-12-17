@@ -1,0 +1,15 @@
+.ok-proto { display: flex; gap: 48px; align-items: flex-start; justify-content: center; padding: 32px 24px; min-height: 100vh;
+  background: var(--ok-color-surface-muted); flex-wrap: wrap; }
+.ok-proto__panel { width: 320px; display: flex; flex-direction: column; gap: 16px; padding-top: 8px; }
+.ok-proto__kicker { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ok-color-accent-text); }
+.ok-proto__title { margin: 0; font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+.ok-proto__note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--ok-color-sub); }
+.ok-proto__now { padding: 14px 16px; border-radius: 12px; background: var(--ok-color-surface); border: 1px solid var(--ok-color-line); }
+.ok-proto__now h3 { margin: 0 0 4px; font-size: 15px; }
+.ok-proto__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.ok-proto__list button { width: 100%; text-align: left; padding: 8px 10px; border-radius: 8px; border: 0; background: none;
+  font: inherit; font-size: 14px; color: var(--ok-color-ink); cursor: pointer; }
+.ok-proto__list button:hover { background: var(--ok-color-accent-soft); }
+.ok-proto__list button[aria-current="true"] { background: var(--ok-color-accent-soft); font-weight: 600; color: var(--ok-color-accent-text); }
+.ok-proto__list button:focus-visible { outline: 3px solid var(--ok-color-accent); outline-offset: 1px; }
+.ok-proto__fine { font-size: 12px; line-height: 1.5; color: var(--ok-color-sub); margin: 0; }

@@ -1,0 +1,28 @@
+{
+  "name": "oakline-design-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Oakline Health design system and clickable prototypes for three health plan app concepts. Fictional brand, invented data.",
+  "type": "module",
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "storybook": "npm run tokens && storybook dev -p 6006",
+    "build-storybook": "npm run tokens && npm run check:contrast && storybook build -o storybook-static"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^8.6.0",
+    "@storybook/addon-essentials": "^8.6.0",
+    "@storybook/blocks": "^8.6.0",
+    "@storybook/react": "^8.6.0",
+    "@storybook/react-vite": "^8.6.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "storybook": "^8.6.0",
+    "vite": "^6.0.0"
+  }
+}
